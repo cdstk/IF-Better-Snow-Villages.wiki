@@ -62,3 +62,18 @@ Recurrent Complex handles it's the generation rate.
 Type: `Village` should be specified
 
 Biomes: `$snowy & $cold`
+
+# Defining Vanilla Components within Class Components
+An alternative to having mods handle their own generation rate is overriding their usage.
+
+>         S:"Better Snow Village Vanilla Components" <
+>             net.blay09.mods.waystones.worldgen.ComponentVillageWaystone, false
+>          >
+
+Disable Waystone's mod handling when generating Better Snow Villages
+
+>         S:"Better Snow Village Class Components" <
+>             net.blay09.mods.waystones.worldgen.ComponentVillageWaystone, 3, 0, 1
+>          >
+
+Add back the Waystone generation, but instead of always generating 1, it now has a 50% chance to spawn.
