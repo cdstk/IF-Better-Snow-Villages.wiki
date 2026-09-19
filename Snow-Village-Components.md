@@ -4,6 +4,8 @@ All types will generate alongside each other
 * Resource Pack - Simple nbt structure files, their generation rates can be modified, but bounding boxes and terrain offsets must be known.
 * Vanilla - Uses Forge's Village Creation Handler system, their generate rates can not be modified and so can only be disabled fully.
 
+[This is a list of all 1.12 Vanilla Village Component Weights and Spawn Count Ranges](https://minecraft.wiki/w/Village/Structure_(old)#Number_and_Frequency_of_Structures)
+
 # Class Components
 Are instances of `StructureVillagePieces.Village` and do not have a visual structure builder, which makes it harder to create custom structure using this type. Generation can be defined in **Better Snow Village Class Components** config _Format: [class, weight, min count, max count]_.
 > 				"net.minecraft.world.gen.structure.StructureVillagePieces$Church, 1, -8, 1",
