@@ -46,6 +46,7 @@ For ease of use, the list can be automatically refreshed with loaded components 
 > 				"ivorius.reccomplex.dynamic.vanillagen.VillageMarketplace_vanilla_85673491, true",
 >				"ivorius.reccomplex.dynamic.vanillagen.BetterSnowVillages_SnowVillageMarketplace_vanilla_5b8ff36c, true",
 `ComponentAnimalFarm` is set to _true_, meaning the Animal Pen from Ice and Fire, will spawn
+
 `ComponentScriberHouse` is set to _false_, meaning the Scriber Villager House that is currently exclusive to Ice and Fire: RotN Edition, will not spawn
 
 ## Recurrent Complex
