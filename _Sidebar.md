@@ -1,4 +1,3 @@
 # Configuration
-Village Generation
-
-Village Component
+* Village Generation
+* Village Component
