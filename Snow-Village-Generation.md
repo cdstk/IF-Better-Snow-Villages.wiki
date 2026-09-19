@@ -28,7 +28,7 @@ Simple recommendations to balance out how often Vanilla Ice and Fire Snow Villag
 ## Migrate Vanilla Ice and Fire's
 * Disable Vanilla Snow Village generation in Ice and Fire's config
 * Set **Better Snow Village Generator** to: _WorldGenerator_
-* Set **Better Snow Village With Vanilla Config** to: _true _
+* Set **Better Snow Village With Vanilla Config** to: _true_
 
 ## Replace Vanilla Ice and Fire's
 * Disable Vanilla Snow Village generation in Ice and Fire's config
